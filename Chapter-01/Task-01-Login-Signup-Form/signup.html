@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Defines the character encoding of the webpage -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the webpage responsive on different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Sets the title displayed on the browser tab -->
+    <title>Sign Up</title>
+
+    <!-- Links the external CSS file for styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main container for the signup form -->
+    <div class="container">
+
+        <!-- Heading of the signup page -->
+        <h2>Sign Up</h2>
+
+        <!-- Signup form starts here -->
+        <form action="#" method="post">
+
+            <!-- Input field for user's full name -->
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname"
+                   placeholder="Enter your full name" required>
+
+            <!-- Input field for user's email address -->
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <!-- Input field for creating a password -->
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password"
+                   placeholder="Create a password" required>
+
+            <!-- Input field for confirming the password -->
+            <label for="confirm">Confirm Password</label>
+            <input type="password" id="confirm" name="confirm"
+                   placeholder="Re-enter your password" required>
+
+            <!-- Button to submit the signup form -->
+            <button type="submit">Create Account</button>
+        </form>
+
+        <!-- Link to the login page for existing users -->
+        <p>Already have an account? <a href="index.html">Login</a></p>
+
+    </div>
+</body>
+</html>
