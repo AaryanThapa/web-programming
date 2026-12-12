@@ -1,0 +1,1 @@
+I used AI to help me with writing the CSS code and a little part of the HTML code. I also used it to understand and improve my webpage design. Most of the work and implementation were done by me.
