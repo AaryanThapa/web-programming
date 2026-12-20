@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aaryan Thapa - Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Aaryan Thapa</h1>
+    <p>Computer Engineering student who loves building things for the web</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="img.jpg" alt="Aaryan Thapa">
+      <p>I am a third-year computer engineering student. I enjoy solving problems with code and I am learning web development this semester. In my free time I like music and football.</p>
+      <p>Visit <a href="https://developer.mozilla.org">MDN Web Docs</a>, my favourite place to learn HTML.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <table>
+        <tr>
+          <th>Level</th>
+          <th>Institution</th>
+          <th>Year</th>
+        </tr>
+        <tr>
+          <td>Bachelor (running)</td>
+          <td>Engineering College</td>
+          <td>2023 - present</td>
+        </tr>
+        <tr>
+          <td>+2 Science</td>
+          <td>Higher Secondary School</td>
+          <td>2021 - 2023</td>
+        </tr>
+        <tr>
+          <td>SEE</td>
+          <td>Secondary School</td>
+          <td>2021</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="interests">
+      <h2>Interests and Goals</h2>
+      <div class="columns">
+        <div>
+          <h3>My hobbies</h3>
+          <ul>
+            <li>Playing football</li>
+            <li>Listening to music</li>
+            <li>Reading tech blogs</li>
+            <li>Photography</li>
+          </ul>
+        </div>
+        <div>
+          <h3>My goals this semester</h3>
+          <ol>
+            <li>Build my own portfolio website</li>
+            <li>Learn JavaScript properly</li>
+            <li>Finish the web project on time</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <label>Full name:</label>
+        <input type="text">
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Phone (10 digits):</label>
+        <input type="text" maxlength="10">
+
+        <fieldset>
+          <legend>Gender</legend>
+          <input type="radio" name="gender"> Male
+          <input type="radio" name="gender"> Female
+          <input type="radio" name="gender"> Other
+        </fieldset>
+
+        <label>Program:</label>
+        <select>
+          <option>-- Select --</option>
+          <option>Computer Engineering</option>
+          <option>Electronics Engineering</option>
+          <option>Civil Engineering</option>
+        </select>
+
+        <fieldset>
+          <legend>Interests</legend>
+          <input type="checkbox"> Web development
+          <input type="checkbox"> AI
+          <input type="checkbox"> Networks
+        </fieldset>
+
+        <label>Message:</label>
+        <textarea rows="5"></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aaryan Thapa | <a href="#about">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
