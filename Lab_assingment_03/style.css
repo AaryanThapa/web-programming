@@ -1,0 +1,155 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef1f7;
+    color: #26384d;
+    line-height: 1.5;
+}
+
+/* Header */
+.header {
+    background-color: #203d60;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.header p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Navigation using Flexbox */
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.about {
+    margin-bottom: 20px;
+}
+
+.about h2,
+.gallery-section h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.about p {
+    font-size: 14px;
+}
+
+/* Gallery using CSS Grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+/* Individual Gallery Cards */
+.card {
+    background-color: white;
+    border-radius: 6px;
+    padding: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+.card-content {
+    padding: 8px 2px 4px;
+}
+
+.card h3 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.card p {
+    font-size: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #dce5f3;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* Tablet: 601px to 900px */
+@media screen and (min-width: 601px) and (max-width: 900px) {
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile: 600px or below */
+@media screen and (max-width: 600px) {
+
+    .header {
+        padding: 20px 10px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 180px;
+    }
+
+}
